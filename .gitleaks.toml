@@ -1,0 +1,20 @@
+# gitleaks: reglas por defecto + datos de una auditoría real que nunca deben publicarse.
+[extend]
+useDefault = true
+
+[[rules]]
+id = "mac-address"
+description = "Dirección MAC real (los ejemplos deben ir anonimizados)"
+regex = '''\b[0-9a-fA-F]{2}(?::[0-9a-fA-F]{2}){5}\b'''
+keywords = [":"]
+
+[[rules]]
+id = "zte-serial"
+description = "Número de serie de router ZTE"
+regex = '''\bZTE[0-9A-Z]{8,}\b'''
+keywords = ["zte"]
+
+[[rules]]
+id = "auditoria-real"
+description = "Las carpetas auditoria-*/ contienen datos de una casa: no se suben"
+path = '''(?:^|/)auditoria-[^/]+/'''
