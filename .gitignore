@@ -1,0 +1,7 @@
+# Datos reales de auditorías: contienen SSID, MACs, IPs y números de serie
+auditoria-*/
+*.private.md
+*.cfg
+*.bin
+*.png
+!ejemplo/*.png
